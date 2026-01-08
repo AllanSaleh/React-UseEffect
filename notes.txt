@@ -1,0 +1,20 @@
+React's Component LifeCycle
+
+- Mount: The component is created and added to the page
+    - 1st Render
+
+- Update: The component chaqnges because of data changed (props or state changed)
+
+- UnMount: The component is removed from the page
+
+
+UseEffect is a REact Hook that lets you run code at a specific time in a component LifeCycle.
+
+Allows us to handle side effects. 
+
+Side effects are: 
+- fetching data
+- starting a timer
+- listening to window resizes
+- saving data to Local Storage
+
