@@ -1,10 +1,9 @@
-import Basics from "./components/Basics"
-import MyUsers from "./components/MyUsers"
+import Home from "./Pages/Home"
+
 function App() {
   return (
     <>
-      {/* <Basics /> */}
-      <MyUsers />
+      <Home />
     </>
   )
 }

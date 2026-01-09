@@ -26,7 +26,7 @@ const Basics = () => {
     <>
         <h1>My Count is {counter}</h1>
         <button onClick={() => setCounter(counter + 1)}>Add to counter</button>
-        {message ? <h3>{message}</h3> : <></>}
+        {message && <h3>{message}</h3>}
     </>
   )
 }
